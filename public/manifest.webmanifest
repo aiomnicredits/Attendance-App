@@ -1,0 +1,26 @@
+{
+  "name": "WORLDBUILDING — Staff Attendance, Ops & Earnings",
+  "short_name": "WORLDBUILDING",
+  "description": "World Building all-in-one CRED-style Staff Attendance, Operations, Daily Earnings, Incentives & UPI Payouts PWA.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0D0D0D",
+  "theme_color": "#0D0D0D",
+  "categories": ["business", "productivity", "finance"],
+  "icons": [
+    {
+      "src": "/assets/wb-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/wb-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

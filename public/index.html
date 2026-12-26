@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#0D0D0D" />
+  <meta name="description" content="WORLDBUILDING — High-end mobile-first Staff Attendance, Operations, Daily Earnings, Incentives & UPI Payouts management platform." />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="WORLDBUILDING" />
+  <title>WORLDBUILDING — Staff Attendance, Ops &amp; Earnings</title>
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="icon" type="image/png" href="/assets/wb-icon-192.png" />
+  <link rel="shortcut icon" type="image/png" href="/assets/wb-icon-192.png" />
+  <link rel="apple-touch-icon" href="/assets/wb-icon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles/wb-tokens.css?v=7" />
+  <link rel="stylesheet" href="/styles/wb-app.css?v=7" />
+</head>
+<body>
+  <div id="app">
+    <div class="wb-boot">
+      <div class="wb-boot-mark" aria-label="WORLDBUILDING">
+        <img src="/assets/worldbuilding-logo.jpg" alt="WORLDBUILDING" style="width:220px;height:auto;border-radius:14px;border:1px solid #2C2C2E;display:block;box-shadow:0 16px 40px rgba(0,0,0,0.75);" />
+      </div>
+      <div class="wb-boot-bar"><span></span></div>
+      <div class="wb-boot-sub">INITIALIZING SECURE OPS WORKSPACE</div>
+    </div>
+  </div>
+
+  <div id="wb-modal-root" aria-live="polite"></div>
+  <div id="wb-drawer-root"></div>
+  <div id="wb-toast-root" class="wb-toast-stack" aria-live="polite"></div>
+
+  <script type="module" src="/js/wb-app.js?v=7"></script>
+</body>
+</html>

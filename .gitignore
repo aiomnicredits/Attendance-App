@@ -1,0 +1,9 @@
+# Secrets & runtime state
+.env
+data/
+
+# Dependencies & logs
+node_modules/
+*.log
+.DS_Store
+Thumbs.db

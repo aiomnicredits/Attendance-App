@@ -1,0 +1,71 @@
+/* WORLDBUILDING — CRED-Style Neo-Brutalist Dark-Luxury Tokens */
+:root {
+  /* Core Surfaces */
+  --wb-void: #080808;
+  --wb-bg: #0D0D0D;
+  --wb-bg-alt: #141414;
+  --wb-card: #18181A;
+  --wb-card-2: #202024;
+  --wb-card-elev: #26262B;
+  --wb-glass: rgba(20, 20, 22, 0.86);
+  --wb-border: #2C2C2E;
+  --wb-border-strong: #3A3A3E;
+  --wb-border-gold: rgba(212, 175, 55, 0.42);
+
+  /* Typography */
+  --wb-font-display: 'Space Grotesk', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --wb-font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --wb-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Text */
+  --wb-text: #F5F5F7;
+  --wb-text-platinum: #E5E7EB;
+  --wb-text-secondary: #A1A1AA;
+  --wb-text-muted: #71717A;
+  --wb-text-faint: #52525B;
+
+  /* Brand Luxury Accents (Exact WORLDBUILDING Reference + CRED Metal) */
+  --wb-gold: #D4AF37;
+  --wb-gold-bright: #F3D37A;
+  --wb-gold-deep: #9A7B1E;
+  --wb-gold-soft: rgba(212, 175, 55, 0.14);
+  --wb-gold-grad: linear-gradient(135deg, #F3D37A 0%, #D4AF37 52%, #A67C1E 100%);
+  --wb-platinum-grad: linear-gradient(135deg, #FFFFFF 0%, #D4D4D8 48%, #71717A 100%);
+  --wb-obsidian-grad: linear-gradient(145deg, #252529 0%, #161618 60%, #0F0F11 100%);
+
+  /* Semantic Accents */
+  --wb-emerald: #10B981;
+  --wb-emerald-bright: #34D399;
+  --wb-emerald-soft: rgba(16, 185, 129, 0.15);
+  --wb-amber: #F59E0B;
+  --wb-amber-soft: rgba(245, 158, 11, 0.15);
+  --wb-rose: #F43F5E;
+  --wb-rose-soft: rgba(244, 63, 94, 0.15);
+  --wb-sky: #38BDF8;
+  --wb-sky-soft: rgba(56, 189, 248, 0.15);
+  --wb-violet: #A78BFA;
+  --wb-violet-soft: rgba(167, 139, 250, 0.15);
+
+  /* Radii (Neo-brutalist crisp luxury) */
+  --r-xs: 6px;
+  --r-sm: 10px;
+  --r-md: 14px;
+  --r-lg: 18px;
+  --r-xl: 24px;
+  --r-pill: 999px;
+
+  /* Elevation & Glows */
+  --sh-card: 0 8px 28px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  --sh-brutal: 0 4px 0 #000000, 0 12px 28px rgba(0, 0, 0, 0.6);
+  --sh-gold: 0 8px 28px rgba(212, 175, 55, 0.22);
+  --sh-emerald: 0 8px 24px rgba(16, 185, 129, 0.22);
+
+  /* Layout */
+  --shell-max-w: 440px;
+  --topbar-h: 62px;
+  --bottomnav-h: 72px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-snap: cubic-bezier(0.34, 1.4, 0.64, 1);
+}
